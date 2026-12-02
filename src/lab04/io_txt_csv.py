@@ -1,4 +1,3 @@
-import lib 
 import csv
 from pathlib import Path
 from typing import Iterable, Sequence

@@ -1,0 +1,14 @@
+$ python3 -m src.lab06.cli_text cat --input data/samples/missing.txt
+usage: python3 -m src.lab06.cli_text [-h] {cat,stats} ...
+python3 -m src.lab06.cli_text: error: Входной файл не найден: data/samples/missing.txt
+[Код завершения: 2]
+
+$ python3 -m src.lab06.cli_text stats --input data/samples/people.txt --top 0
+usage: python3 -m src.lab06.cli_text stats [-h] --input INPUT [--top TOP]
+python3 -m src.lab06.cli_text stats: error: argument --top: число должно быть больше нуля
+[Код завершения: 2]
+
+$ python3 -m src.lab06.cli_convert json2csv --in data/samples/people.json
+usage: python3 -m src.lab06.cli_convert json2csv [-h] --in INPUT --out OUTPUT
+python3 -m src.lab06.cli_convert json2csv: error: the following arguments are required: --out
+[Код завершения: 2]

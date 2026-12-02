@@ -1,0 +1,73 @@
+$ python3 -m src.lab06.cli_text --help
+usage: python3 -m src.lab06.cli_text [-h] {cat,stats} ...
+
+Вывод файлов и частоты слов
+
+positional arguments:
+  {cat,stats}
+    cat        вывести содержимое файла
+    stats      подсчитать частоты слов
+
+options:
+  -h, --help   show this help message and exit
+[Код завершения: 0]
+
+$ python3 -m src.lab06.cli_text cat --help
+usage: python3 -m src.lab06.cli_text cat [-h] --input INPUT [-n]
+
+options:
+  -h, --help     show this help message and exit
+  --input INPUT  путь к файлу UTF-8
+  -n             нумеровать строки с 1
+[Код завершения: 0]
+
+$ python3 -m src.lab06.cli_text stats --help
+usage: python3 -m src.lab06.cli_text stats [-h] --input INPUT [--top TOP]
+
+options:
+  -h, --help     show this help message and exit
+  --input INPUT  путь к тексту UTF-8
+  --top TOP      количество слов в топе, больше нуля (по умолчанию: 5)
+[Код завершения: 0]
+
+$ python3 -m src.lab06.cli_convert --help
+usage: python3 -m src.lab06.cli_convert [-h] {json2csv,csv2json,csv2xlsx} ...
+
+Конвертеры JSON, CSV и XLSX
+
+positional arguments:
+  {json2csv,csv2json,csv2xlsx}
+    json2csv            преобразовать JSON в CSV
+    csv2json            преобразовать CSV в JSON
+    csv2xlsx            преобразовать CSV в XLSX
+
+options:
+  -h, --help            show this help message and exit
+[Код завершения: 0]
+
+$ python3 -m src.lab06.cli_convert json2csv --help
+usage: python3 -m src.lab06.cli_convert json2csv [-h] --in INPUT --out OUTPUT
+
+options:
+  -h, --help    show this help message and exit
+  --in INPUT    входной файл
+  --out OUTPUT  выходной файл
+[Код завершения: 0]
+
+$ python3 -m src.lab06.cli_convert csv2json --help
+usage: python3 -m src.lab06.cli_convert csv2json [-h] --in INPUT --out OUTPUT
+
+options:
+  -h, --help    show this help message and exit
+  --in INPUT    входной файл
+  --out OUTPUT  выходной файл
+[Код завершения: 0]
+
+$ python3 -m src.lab06.cli_convert csv2xlsx --help
+usage: python3 -m src.lab06.cli_convert csv2xlsx [-h] --in INPUT --out OUTPUT
+
+options:
+  -h, --help    show this help message and exit
+  --in INPUT    входной файл
+  --out OUTPUT  выходной файл
+[Код завершения: 0]

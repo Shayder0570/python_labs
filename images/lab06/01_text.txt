@@ -1,0 +1,24 @@
+$ python3 -m src.lab06.cli_text cat --input data/samples/people.csv
+name,age,city
+Алиса,22,Санкт-Петербург
+Борис,25,Москва
+Елена,20,Казань
+[Код завершения: 0]
+
+$ python3 -m src.lab06.cli_text cat --input data/samples/people.csv -n
+1	name,age,city
+2	Алиса,22,Санкт-Петербург
+3	Борис,25,Москва
+4	Елена,20,Казань
+[Код завершения: 0]
+
+$ python3 -m src.lab06.cli_text stats --input data/samples/people.txt --top 5
+Всего слов: 18
+Уникальных слов: 11
+Топ-5:
+python:4
+изучает:3
+анализ:2
+данных:2
+алиса:1
+[Код завершения: 0]
